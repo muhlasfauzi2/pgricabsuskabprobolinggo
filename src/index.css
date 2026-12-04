@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-maroon-950: #3D060B;
+  --color-maroon-900: #5B0A11;
+  --color-maroon-800: #7A111A;
+  --color-maroon-700: #991B26;
+  --color-maroon-600: #B52431;
+  --color-maroon-100: #FCE8EA;
+  --color-maroon-50: #FDF4F5;
+
+  --color-gold-700: #8D6818;
+  --color-gold-600: #AD8224;
+  --color-gold-500: #C89B3C;
+  --color-gold-400: #E0B85A;
+  --color-gold-100: #FAF0D7;
+  --color-gold-50: #FDF9EE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}

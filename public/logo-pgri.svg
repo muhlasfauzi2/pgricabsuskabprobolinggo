@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="maroonGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#991B26" />
+      <stop offset="100%" stop-color="#5B0A11" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="20" y1="15" x2="100" y2="105" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0B85A" />
+      <stop offset="100%" stop-color="#AD8224" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield / Crest -->
+  <circle cx="60" cy="60" r="56" fill="url(#maroonGrad)" stroke="url(#goldGrad)" stroke-width="4" />
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#FAF0D7" stroke-opacity="0.35" stroke-width="1.2" />
+  <!-- Open Book -->
+  <path
+    d="M30 74C38 70 49 70 60 76C71 70 82 70 90 74V87C81 83 70 83 60 89C50 83 39 83 30 87V74Z"
+    fill="#FFFFFF"
+    stroke="url(#goldGrad)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <line x1="60" y1="76" x2="60" y2="89" stroke="#7A111A" stroke-width="2" />
+  <!-- Torch Handle -->
+  <path d="M56 50H64L62 73H58L56 50Z" fill="url(#goldGrad)" />
+  <!-- Torch Flame -->
+  <path
+    d="M60 22C60 22 70 32 70 40C70 45.5 65.5 50 60 50C54.5 50 50 45.5 50 40C50 32 60 22 60 22Z"
+    fill="#E0B85A"
+  />
+  <path
+    d="M60 29C60 29 65 35 65 40.5C65 43.5 62.8 46 60 46C57.2 46 55 43.5 55 40.5C55 35 60 29 60 29Z"
+    fill="#FFFFFF"
+  />
+  <!-- Wings / Rays -->
+  <path d="M24 54C32 52 40 55 46 61C38 61 30 59 24 54Z" fill="url(#goldGrad)" />
+  <path d="M96 54C88 52 80 55 74 61C82 61 90 59 96 54Z" fill="url(#goldGrad)" />
+  <path d="M28 43C36 43 43 47 48 53C40 52 33 49 28 43Z" fill="#FAF0D7" fill-opacity="0.85" />
+  <path d="M92 43C84 43 77 47 72 53C80 52 87 49 92 43Z" fill="#FAF0D7" fill-opacity="0.85" />
+</svg>

@@ -11,7 +11,7 @@ const priorityBadgeStyle: Record<string, string> = {
 
 export function StatsAndAnnouncements() {
   return (
-    <section id="pengumuman" className="py-14 md:py-16 bg-[#FAF8F5]">
+    <section id="sekilas" className="py-14 md:py-16 bg-[#FAF8F5]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
         {/* Ringkasan Statistik Organisasi */}
         <div>
@@ -51,7 +51,10 @@ export function StatsAndAnnouncements() {
         </div>
 
         {/* Papan Pengumuman Penting */}
-        <div className="bg-white rounded-xl border border-stone-200 p-6 md:p-8 shadow-xs">
+        <div
+          id="pengumuman"
+          className="bg-white rounded-xl border border-stone-200 p-6 md:p-8 shadow-xs scroll-mt-4"
+        >
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-stone-200">
             <div className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-md bg-maroon-800 text-white flex items-center justify-center">

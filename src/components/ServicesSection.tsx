@@ -61,7 +61,10 @@ export function ServicesSection() {
         {/* KTA Digital & Advokasi */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Panduan KTA Digital */}
-          <div className="lg:col-span-7 bg-[#FAF8F5] rounded-xl border border-stone-200 p-6 md:p-8 space-y-6">
+          <div
+            id="kta-digital"
+            className="lg:col-span-7 bg-[#FAF8F5] rounded-xl border border-stone-200 p-6 md:p-8 space-y-6 scroll-mt-4"
+          >
             <div className="flex items-start justify-between gap-4">
               <div className="flex items-center gap-3">
                 <div className="w-11 h-11 rounded-md bg-maroon-800 text-gold-400 flex items-center justify-center shrink-0">
@@ -115,7 +118,10 @@ export function ServicesSection() {
           </div>
 
           {/* Advokasi & Perlindungan Hukum */}
-          <div className="lg:col-span-5 bg-maroon-900 text-white rounded-xl p-6 md:p-8 flex flex-col justify-between space-y-6">
+          <div
+            id="advokasi"
+            className="lg:col-span-5 bg-maroon-900 text-white rounded-xl p-6 md:p-8 flex flex-col justify-between space-y-6 scroll-mt-4"
+          >
             <div className="space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-400 text-xs font-bold">
                 <Scale className="w-3.5 h-3.5" aria-hidden="true" />
@@ -161,7 +167,10 @@ export function ServicesSection() {
         </div>
 
         {/* Download Area */}
-        <div id="unduhan" className="bg-[#FAF8F5] rounded-xl border border-stone-200 p-6 md:p-8">
+        <div
+          id="unduhan"
+          className="bg-[#FAF8F5] rounded-xl border border-stone-200 p-6 md:p-8 scroll-mt-4"
+        >
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-stone-200">
             <div>
               <h3 className="text-2xl font-bold text-stone-900">Download Area</h3>

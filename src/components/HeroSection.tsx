@@ -60,7 +60,7 @@ export function HeroSection() {
   return (
     <section id="beranda" className="relative bg-maroon-950">
       {/* Slider Viewport */}
-      <div className="relative min-h-[480px] md:min-h-[560px] flex items-center overflow-hidden">
+      <div className="relative min-h-[400px] md:min-h-[450px] flex items-center overflow-hidden">
         {heroSlides.map((slide, idx) => (
           <div
             key={slide.id}
@@ -79,7 +79,7 @@ export function HeroSection() {
         ))}
 
         {/* Slide Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 sm:py-16 md:py-24 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-20 sm:pt-14 sm:pb-20 md:py-14 w-full">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-400 text-[11px] sm:text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">
               <span className="w-1.5 h-1.5 rounded-full bg-gold-400" />
@@ -113,7 +113,7 @@ export function HeroSection() {
         </div>
 
         {/* Slider Controls */}
-        <div className="absolute bottom-4 inset-x-0 sm:inset-x-auto sm:bottom-6 sm:right-8 z-20 flex items-center justify-center gap-2">
+        <div className="absolute bottom-4 inset-x-0 sm:inset-x-auto sm:bottom-5 sm:right-8 z-20 flex items-center justify-center gap-2">
           <button
             type="button"
             onClick={goPrev}
@@ -149,7 +149,7 @@ export function HeroSection() {
 
       {/* Quick Links Strip */}
       <div className="bg-[#FAF8F5] border-b border-stone-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-4 sm:-mt-6 md:-mt-8 relative z-20 pb-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
             {quickLinks.map((item) => {
               const Icon = item.icon;

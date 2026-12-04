@@ -114,8 +114,11 @@ export function NewsAndGallerySection() {
   }, [filteredGallery, galleryPage]);
 
   return (
-    <section id="berita" className="py-16 md:py-20 bg-[#FAF8F5]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+    <section className="py-16 md:py-20 bg-[#FAF8F5]">
+      <div
+        id="berita"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 scroll-mt-5 md:scroll-mt-6"
+      >
         {/* Berita & Kegiatan */}
         <div>
           <div className="mb-8">

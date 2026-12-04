@@ -40,8 +40,11 @@ export function ContactAndFooter() {
   return (
     <>
       {/* Kontak & Lokasi */}
-      <section id="kontak" className="py-16 md:py-20 bg-[#FAF8F5] border-t border-stone-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-16 md:py-20 bg-[#FAF8F5] border-t border-stone-200">
+        <div
+          id="kontak"
+          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-5 md:scroll-mt-6"
+        >
           <div className="mb-10">
             <span className="text-xs font-bold uppercase tracking-widest text-gold-700">
               Kontak & Lokasi

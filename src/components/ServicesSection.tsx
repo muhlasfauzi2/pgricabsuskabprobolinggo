@@ -42,8 +42,11 @@ export function ServicesSection() {
   };
 
   return (
-    <section id="layanan" className="py-16 md:py-20 bg-white border-t border-stone-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+    <section className="py-16 md:py-20 bg-white border-t border-stone-200">
+      <div
+        id="layanan"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 scroll-mt-5 md:scroll-mt-6"
+      >
         {/* Header */}
         <div>
           <span className="text-xs font-bold uppercase tracking-widest text-gold-700">
